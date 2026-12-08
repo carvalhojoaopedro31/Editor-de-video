@@ -1,0 +1,4 @@
+# Videos finais (pesados) nao vao pro git
+Videos-Editados/**/*.mp4
+Videos-Editados/**/*.mov
+Videos-Editados/**/*.webm
