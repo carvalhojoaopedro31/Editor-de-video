@@ -2,3 +2,7 @@
 Videos-Editados/**/*.mp4
 Videos-Editados/**/*.mov
 Videos-Editados/**/*.webm
+
+# Renders e rascunhos de Reels
+renders/
+*.mov

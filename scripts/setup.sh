@@ -15,3 +15,5 @@ if npx -y hyperframes models list 2>/dev/null | grep -qi "parakeet.*install"; th
 echo "== hyperframes doctor"; npx -y hyperframes doctor 2>&1 | grep -E "✓|!|✗" | head -30
 echo "== Testes da skill youtube-edit"
 (cd "$(dirname "$0")/../.claude/skills/youtube-edit/scripts" && python3 -m unittest tests 2>&1 | tail -3)
+echo "== Testes da skill reels-edit"
+(cd "$(dirname "$0")/../.claude/skills/reels-edit/scripts" && python3 -m unittest tests 2>&1 | tail -3)

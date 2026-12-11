@@ -5,7 +5,8 @@ Este repositório é o meu estúdio de edição. Responda em português do Brasi
 ## Como trabalhar
 1. Rode `bash scripts/setup.sh` no início de qualquer sessão nova (ele confere/instala FFmpeg, auto-editor, Parakeet, yt-dlp, numpy e roda os testes).
 2. Para editar vídeo de YouTube: use a skill `youtube-edit` (`.claude/skills/youtube-edit/SKILL.md`). Leia o SKILL.md inteiro antes e siga o pipeline dele.
-3. Para animações, títulos, legendas e render: use as skills do HyperFrames (`hyperframes`, `hyperframes-cli`, `media-use`, `hyperframes-registry`).
+3. Para Reels do Instagram (vertical 1080x1920): use a skill `reels-edit` (`.claude/skills/reels-edit/SKILL.md`) e leia antes o `ESTILO.md` ao lado dela (ele vence as outras regras).
+4. Para animações, títulos, legendas e render: use as skills do HyperFrames (`hyperframes`, `hyperframes-cli`, `media-use`, `hyperframes-registry`).
 
 ## Regras fixas
 - Rascunhos e testes ficam fora de `Videos-Editados/` (use a pasta temporária da sessão).
