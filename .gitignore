@@ -6,3 +6,4 @@ Videos-Editados/**/*.webm
 # Renders e rascunhos de Reels
 renders/
 *.mov
+__pycache__/
