@@ -17,3 +17,7 @@ echo "== Testes da skill youtube-edit"
 (cd "$(dirname "$0")/../.claude/skills/youtube-edit/scripts" && python3 -m unittest tests 2>&1 | tail -3)
 echo "== Testes da skill reels-edit"
 (cd "$(dirname "$0")/../.claude/skills/reels-edit/scripts" && python3 -m unittest tests 2>&1 | tail -3)
+echo "== Testes da skill youtube-dark"
+(cd "$(dirname "$0")/../.claude/skills/youtube-dark/scripts" && python3 -m unittest tests 2>&1 | tail -3)
+echo "== Testes da skill reels-cortes"
+(cd "$(dirname "$0")/../.claude/skills/reels-cortes/scripts" && python3 -m unittest tests 2>&1 | tail -3)

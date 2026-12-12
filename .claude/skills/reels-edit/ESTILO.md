@@ -1,6 +1,6 @@
 # ESTILO.md (fonte única do estilo do João)
 
-> Vence qualquer outra regra da skill `reels-edit` e das skills do HyperFrames. Ler inteiro antes de cada edição.
+> Vence qualquer outra regra das skills `reels-edit` e `reels-cortes` e das skills do HyperFrames. Ler inteiro antes de cada edição.
 > **Versão 0 (11/12/2026).** Feita a partir de 2 referências: gravações de tela de um carrossel de exemplos de motion
 > design feitos com Claude ("História estilo Vox" sobre Gêngis Khan e "Sua loja em comercial", campanha conceitual do
 > Mercado Livre Full), repostado no story do @apolice_seg. As duas não têm narração nem legenda: tudo que fala de voz e
@@ -120,6 +120,8 @@ Corte seco sem respiração, punch-in 100 → 115% nas frases-chave, legenda pel
 - Nunca deixo texto em inglês ou com erro de português na tela.
 
 ## 6. Notas (cresce a cada vídeo)
+
+- 12/12/2026: este arquivo passa a valer também para a `reels-cortes` (cortes de vídeo do YouTube). No modo `fit` (gameplay no meio, fundo desfocado), título fica acima do vídeo e legenda abaixo, ambos dentro de 220–1500.
 
 - 11/12/2026: versão 0 escrita a partir de 2 referências sem voz e sem legenda. Itens "(a confirmar)" dependem do
   primeiro Reel com fala. As referências são de outro criador e de uma marca real (Mercado Livre); não entram no repo.

@@ -1,12 +1,17 @@
 ---
 name: reels-edit
-description: Edita um Reel do Instagram (vertical 1080x1920, 30 fps, pt-BR) de ponta a ponta no Claude Code, com HyperFrames. Use quando o João mandar um vídeo (câmera, tela, gameplay) ou uma ideia e pedir "edita esse Reel", "faz um Reel", "vídeo vertical", "corta pro Instagram", ou quando for fazer um Reel só de motion design. Para vídeo horizontal de YouTube use a skill youtube-edit.
+description: Edita um Reel do Instagram (vertical 1080x1920, 30 fps, pt-BR) de um influenciador real falando para a câmera, com HyperFrames. Corta retomadas e pausas, põe legenda, punch-ins, B-roll e cards. Use quando o João mandar uma gravação de alguém falando (celular em pé ou câmera) e pedir "edita esse Reel", "edita o vídeo do influenciador", "faz um Reel dessa fala", ou quiser um Reel só de motion design. Para repartir um vídeo longo do YouTube em vários Reels use reels-cortes; para YouTube horizontal use youtube-edit (falando) ou youtube-dark (sem rosto).
 ---
 
 # Editor de Reels (vertical)
 
-Cópia da `youtube-edit` adaptada para Instagram Reels. Os scripts de corte (`scripts/`) são os mesmos; o que muda é o
-formato, o idioma, a área segura, o ritmo e a montagem (HyperFrames direto, sem `compose.py`).
+Cópia da `youtube-edit` adaptada para Instagram Reels, focada em **pessoa real falando para a câmera** (o João ou
+um influenciador). Os scripts de corte (`scripts/`) são os mesmos; o que muda é o formato, o idioma, a área segura, o
+ritmo e a montagem (HyperFrames direto, sem `compose.py`). Também serve para Reel só de motion design (receitas no
+ESTILO.md).
+
+**Material de terceiro:** gravação de influenciador ou cliente só com autorização dele; o bruto e o render nunca vão
+para o repositório (é público).
 
 Variáveis: `SK=".claude/skills/reels-edit"`, `W="$(mktemp -d)/<nome>"` (rascunho fora do repositório),
 `R="renders"` (saída). `<nome>` = nome do projeto em minúsculas com hífen.
@@ -60,6 +65,21 @@ npx hyperframes transcribe "$W/audio16k.wav" --engine parakeet --language pt -d 
   bloco, com o tempo de cada bloco e quantas palavras (regra de palavras do ESTILO.md). Erros do Parakeet
   (nomes próprios, marcas, números) corrigidos à mão e listados.
 - **Pare e espere a aprovação.**
+
+### Pessoa falando: o que muda em relação ao YouTube
+
+- **Rosto sempre visível e no terço de cima** (olhos perto de y 600 a 750). Card, print e título ficam acima da
+  cabeça ou na metade de baixo, nunca em cima do rosto; a legenda fica abaixo do queixo.
+- **Punch-in na frase-chave:** 100 → 112–120% em 0,3 s, origem nos olhos (não no centro do quadro, que corta a
+  testa). Volta a 100% no corte seguinte. Gravação de celular em 1080p aguenta até ~115% sem ficar mole.
+- **Corte seco entre frases** (jump cut sem disfarce); alterne o enquadramento (100% / 110%) entre cortes seguidos
+  para cada corte parecer intenção, não erro.
+- **B-roll de 1,5 a 3 s** quando a pessoa cita algo que dá para mostrar (produto, print, lugar); a voz continua.
+  Nunca dois B-rolls seguidos, nunca nos primeiros 2 s (o rosto vende o gancho).
+- **Gancho:** a primeira frase dita já é o gancho, com o título na tela ao mesmo tempo. Se a pessoa começou morna,
+  reordenar: abrir com a melhor frase do vídeo e voltar.
+- Gravação horizontal de pessoa falando: `reframe-vertical.py --mode crop` da `reels-cortes` (faixa que segue a pessoa).
+- Áudio de celular: tirar chiado leve (`afftdn=nf=-25`) e nivelar a voz em -14 LUFS antes de montar.
 
 ### Etapa 2: roteiro segundo a segundo + imagens
 
